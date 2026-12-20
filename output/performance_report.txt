@@ -1,0 +1,10 @@
+Initial capital: 100000.00
+Final capital: 101517.69
+Total trades: 2
+Profitable: 2
+Unprofitable: 0
+Breakeven: 0
+Win rate: 100.00%
+Gross P&L: 1599.25
+Net P&L: 1517.69
+Max drawdown: 0.00%
